@@ -24,7 +24,7 @@ const exampleProducts = [
   { name: "Motor M-01", demand: 120, cost: 180 },
   { name: "Sensor S-22", demand: 430, cost: 34 },
   { name: "Cable C-10", demand: 1800, cost: 3.5 },
-  { name: "Valvula V-08", demand: 90, cost: 95 },
+  { name: "Válvula V-08", demand: 90, cost: 95 },
   { name: "Filtro F-12", demand: 520, cost: 8 },
   { name: "Tornillo T-02", demand: 4000, cost: 0.8 }
 ];
