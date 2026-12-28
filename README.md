@@ -2,6 +2,8 @@
 
 Calculadora que clasifica los productos de un inventario según cuánto valor mueven en el año, y explica el resultado paso a paso. La hice para Gerencia de Operaciones, en la universidad.
 
+Ahora es parte de **[Operaciones](https://github.com/cesarveraa/operaciones)**, junto con el plan maestro de producción.
+
 **[Abrir la calculadora](https://got-olive.vercel.app)**
 
 ![Resultado de un ejemplo](docs/resultado.png)
